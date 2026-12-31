@@ -1,0 +1,1 @@
+import{j as a,a as e}from"./index.ef13d210.js";const t=()=>a("footer",{className:"footer",children:e("div",{className:"footer-content",children:[e("p",{children:["\xA9 ",new Date().getFullYear()," Dipen Soni. All rights reserved."]}),e("p",{className:"footer-tagline",children:["Crafted with ",a("i",{className:"fas fa-heart"})," and code"]})]})});export{t as default};
